@@ -31,12 +31,6 @@ Accuracy, macro precision, recall, F1, confusion matrix and classification repor
 ## Structure
 `src/` pipeline, `app.py` dashboard, `config.py` settings, `models/` saved models, `outputs/` results.
 
-## Demo Screenshot
-
-Illustrative preview of the Speech Emotion AI interface (prediction values are mock data):
-
-![Speech Emotion AI interface preview](demo_interface.svg)
-
 ## Future enhancements
 Augmentation, TESS and EMO-DB, attention.
 
