@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+dataset/RAVDESS/*
+!dataset/RAVDESS/.gitkeep
+outputs/features.npz
