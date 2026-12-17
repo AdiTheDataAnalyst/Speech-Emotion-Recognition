@@ -1,6 +1,12 @@
 # Speech Emotion AI
 Recognises eight emotions (neutral, calm, happy, sad, angry, fearful, disgust, surprised) from speech.
 
+## Demo Screenshot
+
+Illustrative preview of the Speech Emotion AI interface (prediction values are mock data):
+
+![Speech Emotion AI interface preview](demo_interface.svg)
+
 **Problem:** text alone loses tone. **Objective:** classify emotion from audio and compare CNN, LSTM and CNN-LSTM.
 
 **Stack:** Python, Librosa, TensorFlow/Keras, scikit-learn, Streamlit, Plotly.
